@@ -2,11 +2,15 @@
 
 I built this clock in 2002 around an Atmel AT89C52, an 8052-family microcontroller. Its face is an 8×8 red/green LED matrix. Each row shows one number in binary, so you can read the date, the time, and the room temperature straight down the face.
 
-![Component side of the hand-built LED clock board, showing the AT89C52 and four pushbuttons](PDRM0592.JPG)
+![Component side of the hand-built LED clock board, showing the AT89C52 and four pushbuttons](clock-board.jpg)
+
+## Cantonese demo
+
+https://github.com/user-attachments/assets/b0ccb1cc-287c-41e5-89e6-61dd8194de8a
 
 ## Reading the clock
 
-The [Cantonese demo](ledclock.mkv) shows the clock on Sunday, December 1, 2002. About six seconds into the recording, the face reads as follows. A `1` is a lit LED. The rightmost column is the least significant bit.
+The demo shows the clock on Sunday, December 1, 2002. About six seconds into the recording, the face reads as follows. A `1` is a lit LED. The rightmost column is the least significant bit.
 
 | Row, top to bottom | LEDs | Reading |
 | --- | --- | --- |
@@ -27,6 +31,6 @@ In the recording I read down the rows, count the seconds from 12 through 16, and
 
 The surviving source file is dated March 15, 2003. The recording shows the clock running in December 2002.
 
-## Recording formats
+## Archive recording
 
-The [original WMV recording](ledclock.wmv) is preserved alongside an [AV1 copy with FLAC audio](ledclock.mkv). The AV1 version keeps the original 320×240 picture and the 32 kHz stereo audio.
+[Download the lossless AV1 and FLAC copy](clock-demo-2002-12-01.mkv) at the original 320×240 resolution with 32 kHz stereo narration.
